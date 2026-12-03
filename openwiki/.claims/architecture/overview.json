@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:270675de83b0b4a10683b1cd21f1a1dc6f67b2b4e3c9c1934c5c6f17b36956d4",
+  "claims": [
+    {
+      "id": "claim_cd0ddc9aba3e4ea7964461881a4045e4",
+      "statement": "The CLI exposes generate, config, techdocs, version and mcp commands as the main frontend.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/cli/main.py",
+          "version": "repo-file-v1:sha256:95eb87f4eab821ff7a5182cd361de5e6cf5574da55d194ded59fa27767b523c2"
+        }
+      ]
+    },
+    {
+      "id": "claim_b9bed11a523940748ff4e907cc2ada46",
+      "statement": "The MCP stdio server exposes analysis and doc-writing tools so external agents can write the docs.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/mcp/server.py",
+          "version": "repo-file-v1:sha256:fd18488612adad6e3deeebaf36de8f94febe162d2194dba0f3464068f7b2600d"
+        }
+      ]
+    },
+    {
+      "id": "claim_5ef1c202005942ee8c24c7f422c7ae94",
+      "statement": "DocumentationGenerator orchestrates analysis, clustering, module documentation and validation.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/documentation_generator.py",
+          "version": "repo-file-v1:sha256:3c3a3a01ae4b0b329d43a541d0534efe59e6521074a05beea2fafef91be2c228"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

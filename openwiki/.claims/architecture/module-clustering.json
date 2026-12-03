@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:35d1eb28280ae5d884a21659066a085dab8d3ccf1e3bd1b6854b5d61fbd621ac",
+  "claims": [
+    {
+      "id": "claim_f11fdc775efb4a2fbc102cbfad5a4e7a",
+      "statement": "Clustering produces a module tree via LLM per batch, super-groups when top level exceeds 3 modules, adds an artifact module, and validates file coverage.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/cluster_modules.py",
+          "version": "repo-file-v1:sha256:ebebbe3824072a24ba80e88f70ea8d0cb6557bf11f3e8d41b866a1d36f5bd05f"
+        }
+      ]
+    },
+    {
+      "id": "claim_b067525907f2464ba3a86a59ba57be6c",
+      "statement": "can_split_module permits delegation only for multi-file modules below max depth with sufficient tokens.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/module_scope.py",
+          "version": "repo-file-v1:sha256:65109402bf6a7bdd0e33f298f1b4229548f85d9ad86ef94404264bbf003f6433"
+        }
+      ]
+    },
+    {
+      "id": "claim_756551846d4843199965e8921856801b",
+      "statement": "Config defines token thresholds such as max_token_per_module and max_token_per_leaf_module that govern clustering and splitting.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/config.py",
+          "version": "repo-file-v1:sha256:da8b10cb7f34c2aa8e30fadd061ed4370a2cfe55b09ebb8ffb7e08e500132a20"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:0adbd2b91773658f69da258fb0ecfff81385ca2e0d10dcc07195e3a95cf8c2be",
+  "claims": [
+    {
+      "id": "claim_ab33f1601a5d4a6eab559481d9686642",
+      "statement": "The incremental updater diffs graphs, repairs the module tree, applies fallback ratios and runs one leaf agent per active leaf in dependency order.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/updater/orchestrator.py",
+          "version": "repo-file-v1:sha256:50bac65507f4c397d7e1520f41fd0aa332a4720b8ca6a6eb0bd32d1e7508b82c"
+        }
+      ]
+    },
+    {
+      "id": "claim_9d33549eb3004dbf8d3f3b7415401059",
+      "statement": "Update options define fallback thresholds such as tau_full 0.5 and tau_tree 0.3 plus k_hop and max_diff_tokens.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/updater/options.py",
+          "version": "repo-file-v1:sha256:b99a6d49507036daf5c7de9a97008bfc5ae42174b1e8bc574ec8bf9a3165c85e"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4f928b9e3e3d53d742c130b4c473d1a260e7bf1cc17cb6736362bd6d2d547a67",
+  "claims": [
+    {
+      "id": "claim_88554a3861b5492ba1ea10c9632fcf63",
+      "statement": "Leaf selection always allows class/interface/struct/artifact components and adds functions only for function-centric repositories.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/dependency_analyzer/leaf_selection.py",
+          "version": "repo-file-v1:sha256:4ed57fea78bfd7fe29a4994eff52f2c5465c6cb06a668321d5ba843cb093238a"
+        }
+      ]
+    },
+    {
+      "id": "claim_aa51d5fde99e407f85daed78a7f89106",
+      "statement": "Cycles in the dependency graph are detected with Tarjan SCC and broken before topological ordering.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/dependency_analyzer/topo_sort.py",
+          "version": "repo-file-v1:sha256:6db61b56d06fbc1159cd1fe146aacfbb4bb2bcc6f9c94deb73a75a3f3199c40c"
+        }
+      ]
+    },
+    {
+      "id": "claim_1412bd843f7a4f8a873731a7df44599c",
+      "statement": "File reads block symlinks and path escapes, using O_NOFOLLOW where available.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/dependency_analyzer/utils/security.py",
+          "version": "repo-file-v1:sha256:145f5fa7f0ff30357ff76b4d78705c8f28834581e96c061181cc944a5ab30e6f"
+        }
+      ]
+    },
+    {
+      "id": "claim_e9c42614134e4dbfa8d1937f2f2f539e",
+      "statement": "Dependency graph building is a facade that runs the parser, saves graph JSON and selects leaf nodes.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/dependency_analyzer/dependency_graphs_builder.py",
+          "version": "repo-file-v1:sha256:038f34271ad1870ebb60d0c99653edb25dec72a39d4c05885cac6ea51d62dfc7"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

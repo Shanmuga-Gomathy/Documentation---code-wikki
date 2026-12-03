@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d3f3cab77cc7dfb041e972ee0336641c8c39b6d0fbcae40aacde57dd6f73e568",
+  "claims": [
+    {
+      "id": "claim_135c5a4e5c214403bde4a9723b6583af",
+      "statement": "The codewiki CLI is the primary entry point, with generate, config, techdocs, version and mcp commands.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/cli/main.py",
+          "version": "repo-file-v1:sha256:95eb87f4eab821ff7a5182cd361de5e6cf5574da55d194ded59fa27767b523c2"
+        }
+      ]
+    },
+    {
+      "id": "claim_ee412392d08444c38cb8fe47ca10ad84",
+      "statement": "CodeWiki is packaged as the codewiki Python package with a console script entry point.",
+      "evidence": [
+        {
+          "resource": "repo://pyproject.toml",
+          "version": "repo-file-v1:sha256:9e163fc2d4612376d238bc22d0df4bb13f36e955265924f588fd7eecc0b5c1c7"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:650c8a1a8c891a108dd1a5d46a281aa12f58ef17539392f97c8c0f025bc01dc5",
+  "claims": [
+    {
+      "id": "claim_b6a5d9d151b944da9fa34337e58fa981",
+      "statement": "CI runs mermaid, pytest (Python 3.12) and ruff lint jobs.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/ci.yml",
+          "version": "repo-file-v1:sha256:d1d2fe22550ab635a8793b582a43510a4132457af70150fddc81e0f314262017"
+        }
+      ]
+    },
+    {
+      "id": "claim_67032b4f1a834832932a835cdd2a6a83",
+      "statement": "The package exposes the codewiki console script and depends on tree-sitter, pydantic-ai, litellm, mcp and other libraries.",
+      "evidence": [
+        {
+          "resource": "repo://pyproject.toml",
+          "version": "repo-file-v1:sha256:9e163fc2d4612376d238bc22d0df4bb13f36e955265924f588fd7eecc0b5c1c7"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

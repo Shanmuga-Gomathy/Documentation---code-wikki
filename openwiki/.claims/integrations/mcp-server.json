@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:79baf5a71bce0faaca2ddee035ab0236f6722f293f41a83f32173bc400889063",
+  "claims": [
+    {
+      "id": "claim_20de5abe44d3448991d07139dacee9f4",
+      "statement": "The MCP server exposes fine-grained tools (analyze_repo, read_code_components, write_doc_file, edit_doc_file, save_module_tree, get_processing_order, get_prompt, close_session) plus legacy generate_docs and get_module_tree.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/mcp/server.py",
+          "version": "repo-file-v1:sha256:fd18488612adad6e3deeebaf36de8f94febe162d2194dba0f3464068f7b2600d"
+        }
+      ]
+    },
+    {
+      "id": "claim_fb8a4709dcac4f7cb2a297515b8121e0",
+      "statement": "Doc writes are restricted to the docs directory and validated for Mermaid.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/mcp/tools/doc_writer.py",
+          "version": "repo-file-v1:sha256:96c8c6bfeb7d2bc56cf2f80fb6b9d9f2422343dcea303a8ce6ddddf7d38b85cd"
+        }
+      ]
+    },
+    {
+      "id": "claim_0ef9a106cda5441993f25f109a1c582a",
+      "statement": "close_session writes the metadata baseline only when docs were written.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/mcp/session.py",
+          "version": "repo-file-v1:sha256:f1d303b7ad8b978bc1dd154142cf70b038f6c1126b1218a4935ddc67a6ceaa07"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

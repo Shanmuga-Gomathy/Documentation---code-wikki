@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:92cb306f2e5fa1d32feca0c74e1733a834d614f2ba1d71fc908e88786abdac7c",
+  "claims": [
+    {
+      "id": "claim_93979049091645b2bf0f085114cf1b4a",
+      "statement": "Module documentation is generated leaf-first, with leaves handled by agents and parents by a single completion call fed child docs.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/documentation_generator.py",
+          "version": "repo-file-v1:sha256:3c3a3a01ae4b0b329d43a541d0534efe59e6521074a05beea2fafef91be2c228"
+        }
+      ]
+    },
+    {
+      "id": "claim_77d27c8221064efb8550534a53fd8266",
+      "statement": "Failed modules are collected and raised as one RuntimeError after the run; existing pages short-circuit so reruns resume.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/documentation_generator.py",
+          "version": "repo-file-v1:sha256:3c3a3a01ae4b0b329d43a541d0534efe59e6521074a05beea2fafef91be2c228"
+        }
+      ]
+    },
+    {
+      "id": "claim_4d4059027b9e49db96612db4b6c705bf",
+      "statement": "The CLI adapter runs the backend generation via asyncio.run over the DocumentationGenerator stages.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/cli/adapters/doc_generator.py",
+          "version": "repo-file-v1:sha256:0e273cd903f57376f228c43b75aa62e43dcfb9810be9d0686f70633893762f58"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

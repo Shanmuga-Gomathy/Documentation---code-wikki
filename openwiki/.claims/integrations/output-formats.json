@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3d37da3888f208968168b3e6b7dda7ce28f368a7a021279694d92d5b13bc08df",
+  "claims": [
+    {
+      "id": "claim_1f4e79ade405451da42daa0d587dc4eb",
+      "statement": "TechDocs export builds an MkDocs project and uses a .codewiki-techdocs marker file to guard directory wiping.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/cli/techdocs_generator.py",
+          "version": "repo-file-v1:sha256:be0222842ebd2b62afb8f7f3391c51705ba55abec04fabbbc4fe6e91aa190c48"
+        }
+      ]
+    },
+    {
+      "id": "claim_d5e10268bfcc4cc0ab6b416a489d86e3",
+      "statement": "Mermaid validation degrades to a warning when the remote validator is unavailable and offers conservative repairs.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/mermaid_support.py",
+          "version": "repo-file-v1:sha256:c088a74886c1229b0b1de038f99a9631d8a808f70621a77df16159fd4dc1a3e2"
+        }
+      ]
+    },
+    {
+      "id": "claim_666d7770691040a58244b51ba87a900d",
+      "statement": "HTMLGenerator renders a GitHub Pages viewer from Jinja2 templates.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/cli/html_generator.py",
+          "version": "repo-file-v1:sha256:ef5e15d6891d1a39140b43062405127913aada94d260ebb0e3e733bd1aa31abe"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3521f418bb6cb4e61f49b337ebdaa659cb68d0f4c7bad26b4041ae5c71d8a943",
+  "claims": [
+    {
+      "id": "claim_bcc7d1726b804061a800716c2ef78de8",
+      "statement": "get_backend selects CawBackend for claude-code and codex providers and PydanticAIBackend otherwise.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/backend.py",
+          "version": "repo-file-v1:sha256:273c2e9c364a44157f3f9f57cd7cf84aa5be4460d407559cceb45fc1cef2b01b"
+        }
+      ]
+    },
+    {
+      "id": "claim_6cc74c2b8ac74651bd3f58432a2ce9b1",
+      "statement": "doc_guard re-prompts an agent up to twice when its page is missing, then raises DocumentationWriteError.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/agent_tools/doc_guard.py",
+          "version": "repo-file-v1:sha256:0416a546c7b057f778f35321a93aae51f0a110a1cd8e3d90ddc4668e0ee734b1"
+        }
+      ]
+    },
+    {
+      "id": "claim_de07d723cdcc498a8c2481d9781cc4fa",
+      "statement": "The caw backend disables native writer tools so agents use str_replace_editor with Mermaid validation.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/caw_backend.py",
+          "version": "repo-file-v1:sha256:d185077d26fb45eac8a3d7660972e4f86cfe8a197709a62c0ea2ea643b89fbbd"
+        }
+      ]
+    },
+    {
+      "id": "claim_ce9396e5ad5348cfb1f9d9468869a9a4",
+      "statement": "Sub-module delegation tool is only offered when can_split_module is true.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/module_scope.py",
+          "version": "repo-file-v1:sha256:65109402bf6a7bdd0e33f298f1b4229548f85d9ad86ef94404264bbf003f6433"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

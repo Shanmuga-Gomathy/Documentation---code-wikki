@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/data-persistence.md": {
+      "pageVersion": "sha256:716a8744b9efbbc8b09dff9f67aa46bb4277805fdc10f1d2f7238e00a70e9908",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/architecture/dependency-analysis.md": {
+      "pageVersion": "sha256:4f928b9e3e3d53d742c130b4c473d1a260e7bf1cc17cb6736362bd6d2d547a67",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/architecture/generation-pipeline.md": {
+      "pageVersion": "sha256:92cb306f2e5fa1d32feca0c74e1733a834d614f2ba1d71fc908e88786abdac7c",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/architecture/llm-backends-and-agents.md": {
+      "pageVersion": "sha256:3521f418bb6cb4e61f49b337ebdaa659cb68d0f4c7bad26b4041ae5c71d8a943",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/architecture/module-clustering.md": {
+      "pageVersion": "sha256:35d1eb28280ae5d884a21659066a085dab8d3ccf1e3bd1b6854b5d61fbd621ac",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/architecture/overview.md": {
+      "pageVersion": "sha256:270675de83b0b4a10683b1cd21f1a1dc6f67b2b4e3c9c1934c5c6f17b36956d4",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/integrations/mcp-server.md": {
+      "pageVersion": "sha256:79baf5a71bce0faaca2ddee035ab0236f6722f293f41a83f32173bc400889063",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/integrations/output-formats.md": {
+      "pageVersion": "sha256:3d37da3888f208968168b3e6b7dda7ce28f368a7a021279694d92d5b13bc08df",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/operations/cli-and-configuration.md": {
+      "pageVersion": "sha256:1c2d9730d91df55650344d30470096bbe97ddf5b65eb8a81a42bcea35deedc3d",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/operations/dependencies-testing-and-ci.md": {
+      "pageVersion": "sha256:650c8a1a8c891a108dd1a5d46a281aa12f58ef17539392f97c8c0f025bc01dc5",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:d3f3cab77cc7dfb041e972ee0336641c8c39b6d0fbcae40aacde57dd6f73e568",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    },
+    "/openwiki/workflows/incremental-updates.md": {
+      "pageVersion": "sha256:0adbd2b91773658f69da258fb0ecfff81385ca2e0d10dcc07195e3a95cf8c2be",
+      "completedBy": "copilot",
+      "completedRunId": "f1e9be3f-9db5-42c3-9d24-df76e66a31a9",
+      "gitHead": "bfa95b6b201a12164e8713d4a802639a1c9a6dbe",
+      "sourceFingerprint": "sha256:0a0a1c80b69780332a2fa39bbbda4bca856f452205ee7a06f4eda5e91ef82f76"
+    }
+  }
+}

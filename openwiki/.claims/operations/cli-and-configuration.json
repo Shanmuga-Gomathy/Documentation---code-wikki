@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1c2d9730d91df55650344d30470096bbe97ddf5b65eb8a81a42bcea35deedc3d",
+  "claims": [
+    {
+      "id": "claim_08cf58fef3c5422296729d31e2559da4",
+      "statement": "Configuration is persisted to ~/.codewiki/config.json with the API key in the keyring or a credentials file fallback.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/cli/config_manager.py",
+          "version": "repo-file-v1:sha256:1e7910348c05c5c854eda4265fb5c270b7b61781e5518b6d2de29bdbc62bef21"
+        }
+      ]
+    },
+    {
+      "id": "claim_8b096ed0c50f4337984c542f79ad42fe",
+      "statement": "The Docker setup disables the keyring and mounts the repo at /workspace plus a config volume.",
+      "evidence": [
+        {
+          "resource": "repo://docker/docker-compose.yml",
+          "version": "repo-file-v1:sha256:3df590e4bab8d013f9378ad3f9b14201f4ce40536da9448f0732baa7f84f68a4"
+        }
+      ]
+    },
+    {
+      "id": "claim_5f3a13531d934c2d808fa3e7c56e6855",
+      "statement": "The generate command exposes flags for output, formats, token limits, models, artifacts and incremental update tuning.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/cli/commands/generate.py",
+          "version": "repo-file-v1:sha256:bb14742fae4b53f2c8290f466c4f7209a5cbc42d671c8b7cb3f2a34c0ab99304"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}

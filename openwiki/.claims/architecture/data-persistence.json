@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:716a8744b9efbbc8b09dff9f67aa46bb4277805fdc10f1d2f7238e00a70e9908",
+  "claims": [
+    {
+      "id": "claim_5e1367f757d648abb725dc14b9743b33",
+      "statement": "CodeWiki persists all state as JSON/Markdown files in the docs directory (module_tree.json, first_module_tree.json, metadata.json, temp/ caches) rather than a database; working files go under <output>/temp.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/config.py#L19-L26",
+          "version": "repo-lines-v1:sha256:4356f00e40c4d5f6c3f8b49f5982edefc577765b108c44d2dc4fa0696d6ed432:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGMwMTcyYjRkMTlmZDQ3Yjc4NzNmMDdiMzEyOTRhZjU3MzQ1YjNhYmU0ZmU4MTdlY2JiOTIyYTlkYjNkNGYwNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDcwZDE5MDg1ZmNlOWNjYTg2NmQwMDBlM2Q0OTY5OTc4NGY3NzgwYzhhNzBlNjc2OGRlOGE2Mjc3ODg3ZmQzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDlhYjQ3YTNjMjllZjU0YjgzY2Y3OWViZjc3NWJmMTQ2YTkxNDczODIyYTI4NWQzMWM4NTY2MWZiNTExYmRjMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjYzY2UxYWJlNjg3ZGM5NDEyMWVkZDEzMWU1OWRkNmEzZjRiZWNlNzVkYzljNzFlYWQyYzY2N2RhZGFkMGIzZSJ9"
+        },
+        {
+          "resource": "repo://codewiki/src/config.py#L346-L366",
+          "version": "repo-lines-v1:sha256:d48d03b8c230765707018d7081667e62004e76b365801444217b3ab46777a844:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU4NDkwM2MyOTA4NzEzYjg4MWQyMmM1MTkzMzNkZjI4MDY3ZDczNDg1ODc3MGMxOWQ0OTk4ZDJlYjk2ODgwNmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJhOWY4YzJiYzdhMTQxYTAyMmFmM2ZlYjhhYjUwMDhlYzI1NzU3ZWYyNGFjZDA0OWY1MDg5YTc0YjdjOWFlODEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZlZmM4N2NmMDM1YzBjN2RjNmQyNGJlZjhlYjAzN2UxYjA2MWQ4ZTM1OWRmYTQxOWUzMzAxODIxZjBjZjdkNDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a45bbdfd8b0d40c1b86aa7f6ba061c8f",
+      "statement": "A resumed run never overwrites an existing module_tree.json with the cached first_module_tree.json, because module_tree.json carries agent-inserted sub-modules.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/documentation_generator.py#L491-L503",
+          "version": "repo-lines-v1:sha256:6801ba6d2074c2c7e5372fa82a4548f0c89ce6b6c2aa0462073d9ad5970505c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhjZjZjNDA0Y2FmMDgzZjY4MzAwYjM3YTU4M2M0Nzk0NzA2MDRkYTFjOTE5YTQxYzZhYzM4MTc1NjNiM2VhNzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjllNjlkMDI0YzRiOWM5YzE1NjI2ZDYyZDEyMWM0NzgyMTViOTE1MTU5Mjg1YTNmMjIzMjE1YjdlNDQ1YWFmZGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg1NWI3NTljMjMxOWZiNTA5YzY4NjFiZTFlZmI3NmE5NTkxNDIwZDhhYjEzM2EyYzllZDI3ZTNkZjQ4YWQ0ZGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM3ZDAyOGMzZmE5Mjc1NDJkNTdkMDMzYjI2ZTRkNWFlYmMyYWViY2JjOGNlYjYwYTgwMDVhNjQ5NzhlNjg1MmUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_4cc4d3c710d54290a574192f1db50ac3",
+      "statement": "ConfigManager stores the API key in the OS keyring, falling back (or when CODEWIKI_NO_KEYRING is set) to ~/.codewiki/credentials.json with 0600 permissions.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/cli/config_manager.py#L19-L74",
+          "version": "repo-lines-v1:sha256:f1f31d17657b8a4a2d0561fda96606f1eb5532fe11516834d2bafd15c2a5bdab:eyJzZWxlY3RlZExpbmVDb3VudCI6NTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhkZDA2MTlhYjg0ZWFmZmNhYWQ4ZDQ2ZDkyZjcyOWNjMGJmNThmNjllZGM1ZGIwOGJjMDg0YThjNTI3NGIxYWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZhOWFiODBlODQ3ZjZkYWZmZDA3ZTIyZTRmYjA4OTc3ZWQ3MmM2MDU4ZjA5MDQwYTgzY2QwYzQ3MjMyMjFmMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjI4NTZjNDcxODE1NDY0ZjYzNTMxY2Y2MjJkNGMyNGY3N2IwM2E3ZGY5NDMxOTJhZGIxYTk4YjE0MjE5ODMyMWEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQyMWJhOTFhZGVkNTZhZWM5Y2RjOGQ3ZTNjZWQwMmQ2MzkxOWIzNWMwNWVhYmU3NGRjNWNkNTUyZTVlMDdmOGMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a467c44a11374f618cfad67887a13eff",
+      "statement": "MCP sessions are in-memory, expire after 2 hours idle, are capped at 10 with oldest eviction.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/mcp/session.py#L21-L100",
+          "version": "repo-lines-v1:sha256:5355ee0b57e6801b10d3632e4b1abeecba877f8a04d4d6d05128f37a6ee1687a:eyJzZWxlY3RlZExpbmVDb3VudCI6ODAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdlYjcwMjU3NTkzZGEwNmY2ODJhM2RkZGE1NGE5ZDI2MGQ0ZmM1MTRmNjQ1MjM3ZjVjYTc0YjA4ZjhkYTYxYTYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZkMDAwNzg3NWRlOGY5MmQ5MmI3ODdhMDE4YzE2YzAwMDQxOGJkNWY5NDk5MjNiOTBmNGQ2M2M3ZWMxNmQ4M2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImExZWY0MWVhZjRmMzBlZDBhYWM1ODFkY2QzMGRmZDU0ZmZhZWJhODZkYmU1Y2Y2MGE3NTA5MGM5OGRlMmJkNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQ3YWQ0OTA0ZmVmZjdlY2FiMDdkNzdmZWFkYmZmMjQ1NGEyZWM2NjNkNzgxNjc0MDRhMmE2Y2VkYTU0ZWVhYzUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e6d0695f028a43039942b24dcbe47409",
+      "statement": "metadata.json is saved atomically via temp file and os.replace, and GenerationArtifacts only stamps language/layout when the run produced pages.",
+      "evidence": [
+        {
+          "resource": "repo://codewiki/src/be/generation_metadata.py#L16-L70",
+          "version": "repo-lines-v1:sha256:55e94437aaa4bf70939909130264f18d28d7a1efedfff3ad9be7e950aac0152a:eyJzZWxlY3RlZExpbmVDb3VudCI6NTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3NTAxMTU4ZWNhZDhkZjk0MWIyODdhMzc1MTk1NTgwYjQ2N2NmM2JjZjZmYTYxNjNjODBiZTFiMGZiNzUwOTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmNzk3ZjU5OWRmYzhkZjcxMTMyZmRkMDY4ZmZkZjUxY2I4Yzg1NjVjNmRlMTY1ODU5YTNiZGE0MGNiMzM3MjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk2Yjc1OTk3MjZmZjUyODRkYWI2MmIxNjIwMDVhYTIwY2RlZjBjZWY4ODJjMjU2YzUzOTNjMGRlM2ZkY2U4N2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoxLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEzMmQ5NWE5MjlmNTdmODc0NGNkMmU3ZDQ5YzgzMTM5MDY2M2ZhMTU2Y2U0OTk2ZmI0Y2FjYjNlMTRkZjJlNGUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-03T10:11:00.394Z"
+  }
+}
